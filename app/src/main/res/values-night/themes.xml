@@ -1,0 +1,9 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Theme.DoAnNhom" parent="Theme.AppCompat.DayNight.DarkActionBar">
+        <!-- Màu cho chế độ tối -->
+
+        <item name="colorOnPrimary">@android:color/white</item>
+    </style>
+
+</resources>

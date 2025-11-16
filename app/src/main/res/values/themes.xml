@@ -1,0 +1,9 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Theme.DoAnNhom" parent="Theme.AppCompat.DayNight.DarkActionBar">
+        <!-- Customize your theme here -->
+
+        <item name="colorOnPrimary">@android:color/white</item>
+    </style>
+
+</resources>
